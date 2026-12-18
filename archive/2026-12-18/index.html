@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ตลาดวันนี้ 18 ธ.ค. 2026</title>
+<meta name="description" content="สรุปข่าวตลาดเช้าแบบอ่านง่ายสำหรับนักลงทุนทั่วไป">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5a6168,#9aa7aa);--rule:light-dark(#dfe3e6,#24343a);--teal:light-dark(#0b5d63,#4fb7bd);--soft:light-dark(#eef5f5,#13232a);--up:light-dark(#0b7a4b,#4cc98d);--dn:light-dark(#b42318,#f07a6e);--warn:light-dark(#9a5b00,#f0b45a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;overflow-x:clip;margin:0;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3,.stance .big,.fig .v{font-family:Anuphan,"IBM Plex Sans Thai",system-ui,sans-serif}
+h1,h2{font-weight:700;line-height:1.3;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,4.6vw,50px)}
+h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:18px}
+h3{font-size:19px;font-weight:600;line-height:1.4;margin:0 0 8px}
+p{margin:0 0 10px}
+a{color:var(--teal)}
+.meta{color:var(--mute);font-size:15px;margin-bottom:14px}
+.hero{border-bottom:1px solid var(--rule)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.lead{font-size:19px;line-height:1.75;margin-top:16px;max-width:58ch}
+.stance{background:var(--teal);color:#fff;border-radius:14px;padding:22px}
+.stance b{display:block;font-size:13px;opacity:.85;font-weight:600}
+.stance .big{font-size:36px;font-weight:700;line-height:1.2;margin:6px 0 10px}
+.stance p{font-size:15px;margin:0}
+.dial{display:flex;gap:4px;margin:14px 0 8px}
+.dial span{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.28)}
+.dial span.on{background:#fff}
+.dlab{display:flex;justify-content:space-between;font-size:12px;opacity:.85}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:2px solid var(--ink)}
+.fig{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule)}
+.fig .n{font-size:14px;color:var(--mute)}
+.fig .v{font-size:26px;font-weight:700;line-height:1.3}
+.fig .c{font-size:15px;font-weight:600}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.note{font-size:14px;line-height:1.7;color:var(--mute);margin-top:12px}
+.quick{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.quick li{padding:14px 16px;background:var(--soft);border-radius:10px}
+.quick b{color:var(--teal)}
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.story{border:1px solid var(--rule);border-radius:12px;padding:18px}
+.score{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin-bottom:8px}
+.score i{display:inline-block;width:18px;height:6px;border-radius:3px;background:var(--rule)}
+.score i.on{background:var(--teal)}
+.story .th{margin-top:10px;font-size:14px;padding-top:10px;border-top:1px dashed var(--rule)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.flow{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 6.5em;align-items:center;gap:10px;font-size:15px}
+.track{position:relative;height:14px;background:var(--soft);border-radius:7px}
+.track .bar{position:absolute;top:0;height:14px;border-radius:7px}
+.track .mid{position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--mute)}
+.row .amt{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.sect{list-style:none;padding:0;margin:0}
+.sect li{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.tag{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;height:fit-content}
+.tag.g{background:color-mix(in srgb,var(--up) 15%,transparent);color:var(--up)}
+.tag.r{background:color-mix(in srgb,var(--dn) 15%,transparent);color:var(--dn)}
+.tag.y{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.step{border-left:3px solid var(--teal);padding:4px 0 4px 14px}
+.step .d{font-weight:700;color:var(--teal)}
+.step.hi .d::after{content:" · สำคัญ";color:var(--dn);font-size:13px}
+.foot{background:var(--soft);font-size:14px;color:var(--mute)}
+.foot a{word-break:break-word}
+.cta{display:inline-block;margin-top:14px;padding:10px 18px;border-radius:10px;border:1px solid var(--teal);text-decoration:none;font-weight:600}
+@media(max-width:760px){.hero .grid,.two{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:7em minmax(0,1fr) 5.5em;font-size:14px}}
+@media(max-width:600px){body{font-size:16px}table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero"><div class="wrap grid">
+  <div>
+    <div class="meta">ตลาดวันนี้ · ศุกร์ 18 ธันวาคม 2026 · ข้อมูลปิดตลาด 17 ธ.ค. · จัดทำ 07:44 น.</div>
+    <h1>หุ้นชิปสหรัฐฯ พุ่งแรงที่สุดในรอบเดือน แต่ดอกเบี้ยโลกยังเป็นขาขึ้น</h1>
+    <p class="lead">Nvidia +11.75% หลังรัฐมนตรีพาณิชย์สหรัฐฯ ลดความกังวลเรื่องชิปไหลไปจีน ขณะที่ ECB ขึ้นดอกเบี้ยตาม Fed และวันนี้ต้องลุ้นธนาคารกลางญี่ปุ่น หุ้นไทยยังถูกต่างชาติขาย</p>
+  </div>
+  <aside class="stance">
+    <b>มุมมองตลาดวันนี้</b>
+    <div class="big">ระมัดระวัง</div>
+    <div class="dial"><span></span><span></span><span class="on"></span><span></span></div>
+    <div class="dlab"><span>Risk-off</span><span>Cautious</span><span>Risk-on</span></div>
+    <p style="margin-top:12px">ข่าวดีเฉพาะกลุ่มเทคโนโลยี แต่ดอกเบี้ย น้ำมัน และเงินต่างชาติไหลออกยังกดดัน · เป็นการประเมินเชิงวิจัย ไม่ใช่คำแนะนำซื้อขาย</p>
+  </aside>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <div class="figs" id="figs"></div>
+  <p class="note">ราคาปิด 17 ธ.ค. ยกเว้นทองโลก น้ำมัน (ราคาล่าสุดหลังตลาดปิด) และ Bitcoin (เช้า 18 ธ.ค. แหล่งข้อมูลต่างกัน) · 1 bps = 0.01% · Yield พันธบัตรไทย 10 ปี ยังยืนยันไม่ได้</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>อ่าน 1 นาที</h2>
+  <ul class="quick">
+    <li><b>หุ้นเทคฟื้น</b> — S&amp;P 500 +3.19%, Nasdaq +4.14% วันที่ดีที่สุดอันดับ 2 ของปี แต่ยังต่ำกว่าจุดสูงสุด 8%</li>
+    <li><b>ดอกเบี้ยยังขึ้น</b> — ตลาดให้โอกาส Fed ขึ้นอีกครั้งเดือน ม.ค. ราว 82% · Yield 10 ปีสหรัฐฯ ใกล้ 5%</li>
+    <li><b>ลุ้น BOJ วันนี้</b> — คาดขึ้นดอกเบี้ยเป็น 1.50% เงินเยนอ่อนแถว 162 อาจมีการแทรกแซงค่าเงิน</li>
+    <li><b>หุ้นไทยแยกทาง</b> — ต่างชาติขาย 3,747 ล้านบาท แต่ DELTA +4.73% · กลุ่มอิเล็กทรอนิกส์น่าได้แรงหนุนต่อ</li>
+    <li><b>ทอง-น้ำมันขึ้น</b> — เหตุโจมตีเรือในตะวันออกกลางดันน้ำมัน ทำให้เงินเฟ้อลงยาก</li>
+  </ul>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>5 ข่าวที่ต้องรู้</h2>
+  <div class="stories" id="stories"></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>ใครซื้อ ใครขาย หุ้นไทย</h2>
+    <p class="meta">SET ปิด 1,439.80 จุด (−0.12%) · มูลค่า 47,034 ล้านบาท · 17 ธ.ค.</p>
+    <div class="flow" id="flow"></div>
+    <p class="note">หน่วย: ล้านบาท · ต่างชาติยังขายพันธบัตรไทยอีกราว 8,900 ล้านบาท · บาทปิด 34.06 อ่อนสุดรอบ 3 สัปดาห์</p>
+  </div>
+  <div>
+    <h2>กลุ่มหุ้นไทยวันนี้</h2>
+    <ul class="sect" id="sect"></ul>
+    <p class="note">แนวต้าน 1,450 · แนวรับ 1,430 จุด (Maybank Securities)</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>ไอเดียกองทุน</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>ประเภท</th><th>มุมมอง</th><th>เหตุผลสั้น ๆ</th><th>ตัวอย่างกองทุน</th></tr></thead><tbody id="funds"></tbody></table></div>
+  <p class="note">AUM จาก Finnomena ที่เปิดอ่านในรอบนี้ · ค่าธรรมเนียมรวมที่เก็บจริงยังยืนยันไม่ได้ ควรตรวจ factsheet ล่าสุดก่อนใช้ · เป็นไอเดียสำหรับวิเคราะห์ต่อ ไม่ใช่คำแนะนำเฉพาะบุคคล</p>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <h2>ปฏิทินที่ต้องจับตา</h2>
+  <div class="steps" id="steps"></div>
+  <p class="note">เวลาประเทศไทย</p>
+</div></section>
+
+<footer class="band foot"><div class="wrap">
+  <p><b>แหล่งข้อมูลหลัก:</b> <a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve</a> · <a href="https://www.bls.gov/news.release/cpi.nr0.htm">BLS</a> · <a href="https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197">Reuters</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html">NBC/Yahoo</a> · <a href="https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026">The Company Chronicle</a> · <a href="https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html">Micron</a> · <a href="https://gfmag.com/economics-policy-regulation/ecb-hikes-rates-as-boe-remains-firm/">Global Finance</a> · <a href="https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249">FXStreet</a> · <a href="https://longbridge.com/en/news/309095356">Longbridge</a> · <a href="https://tradingeconomics.com/united-states/government-bond-yield">Trading Economics</a> · <a href="https://www.infoquest.co.th/2026/694926">InfoQuest</a> · <a href="https://hoonsmart.com/archives/453712">HoonSmart</a> · <a href="https://www.ryt9.com/s/iq/12863646">ryt9</a> · <a href="https://www.goldtraders.or.th/">สมาคมค้าทองคำ</a> · <a href="https://farside.co.uk/btc/">Farside</a> · <a href="https://www.bot.or.th/th/our-roles/monetary-policy/mpc-meeting.html">ธปท.</a> · <a href="https://economyfacts.us/calendar/2026-12">EconomyFacts</a></p>
+  <p>รายงานนี้จัดทำเพื่อเป็นข้อมูลประกอบการตัดสินใจ ไม่ใช่คำแนะนำให้ซื้อหรือขายหลักทรัพย์ใด ๆ การลงทุนมีความเสี่ยง ผู้ลงทุนควรศึกษาข้อมูลก่อนตัดสินใจลงทุน</p>
+  <a class="cta" href="full/">อ่านรายงานฉบับเต็ม →</a>
+  <p style="margin-top:14px"><a href="../">ฉบับย้อนหลัง</a></p>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const figs=[
+ ['S&P 500','7,196.60','+3.19%',1],['Nasdaq','24,420.18','+4.14%',1],['Dow Jones','48,973.79','+2.21%',1],
+ ['US 10 ปี','4.98%','+8 bps',0],['ดอลลาร์ (DXY)','106.06','−0.53%',0],['USD/THB','34.06','บาทอ่อน',0],
+ ['ทองโลก','$3,719','+2.22%',1],['ทองแท่งไทย (ขาย)','59,400','+300 บาท',1],['น้ำมันเบรนท์','$87.51','+1.54%',1],
+ ['Bitcoin','~$45,000','+1–4%',1],['SET','1,439.80','−0.12%',-1]];
+document.getElementById('figs').innerHTML=figs.map(f=>{const cls=f[2].startsWith('+')&&f[3]!==0?'up':(f[2].startsWith('−')&&f[3]===-1?'dn':'');return `<div class="fig"><div class="n">${esc(f[0])}</div><div class="v">${esc(f[1])}</div><div class="c ${cls}">${esc(f[2])}</div></div>`}).join('');
+
+const stories=[
+ [4,'Lutnick ยืนข้าง Nvidia หุ้นชิปพุ่ง','รัฐมนตรีพาณิชย์บอก "ไม่น่าเป็นไปได้" ที่ชิป Nvidia ไหลไปจีนโดยตรง Nvidia +11.75% ดัชนีชิป +8.65% เพิ่มมูลค่า Nasdaq 100 ราว 1.5 ล้านล้านดอลลาร์','DELTA, HANA ได้อานิสงส์ทางอารมณ์ตลาด'],
+ [5,'ธนาคารกลางยังขึ้นดอกเบี้ย','Fed ขึ้นเป็น 4.00–4.25% (9 ธ.ค.) ECB ขึ้นเงินฝากเป็น 2.75% BoE คงที่ 4% ด้วยเสียง 5-4 · เงินเฟ้อสหรัฐฯ 3.7%','ส่วนต่างดอกเบี้ยกว้าง ดึงเงินออกจากพันธบัตรไทย บาทอ่อน'],
+ [4,'วันนี้ลุ้น BOJ','คาดขึ้นจาก 1.25% เป็น 1.50% สูงสุดในรอบ 31 ปี เยนแถว 162 รัฐบาลญี่ปุ่นพร้อมพยุงค่าเงิน','ถ้าเยนแข็งเร็ว หุ้นเอเชียรวมถึง SET อาจผันผวนระหว่างวัน'],
+ [3,'Micron กำไรสูงเป็นประวัติการณ์ แต่หุ้นร่วง','รายได้ 63,610 ล้านดอลลาร์ คาดไตรมาสหน้า 68,000 ล้าน ดีกว่าคาด แต่หุ้นลงราว 4% หลังตลาดปิด เพราะ CEO เตือนเรื่องกฎส่งออกและการหาเงินทุน Data Center','หุ้นชิปเกาหลีและอิเล็กทรอนิกส์ไทยอาจถูกขายทำกำไร'],
+ [4,'น้ำมันขึ้นจากเหตุโจมตีเรือ','เบรนท์ราว 87.5 ดอลลาร์ (+1.5%) WTI ราว 80.6 (+2.9%) หลังเรือบรรทุกน้ำมันเสียหายใกล้ช่องแคบบับเอลมันเดบ','PTTEP ได้ประโยชน์ · AAV และโรงไฟฟ้าเสียประโยชน์']];
+document.getElementById('stories').innerHTML=stories.map(s=>`<article class="story"><div class="score">ผลกระทบ ${[1,2,3,4,5].map(i=>`<i class="${i<=s[0]?'on':''}"></i>`).join('')} ${s[0]}/5</div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><div class="th"><b>เชื่อมกับไทย:</b> ${esc(s[3])}</div></article>`).join('');
+
+const flow=[['ต่างชาติ',-3746.78],['สถาบันในประเทศ',-188.94],['บัญชีโบรกเกอร์',-94.87],['รายย่อยในประเทศ',4030.60]];
+const mx=4100;
+document.getElementById('flow').innerHTML=flow.map(([n,v])=>{const w=Math.abs(v)/mx*50;const left=v<0?50-w:50;return `<div class="row"><span>${esc(n)}</span><div class="track"><div class="mid"></div><div class="bar" style="left:${left}%;width:${w}%;background:var(${v<0?'--dn':'--up'})"></div></div><span class="amt ${v<0?'dn':'up'}">${v>0?'+':'−'}${Math.abs(v).toLocaleString('en-US',{maximumFractionDigits:0})}</span></div>`}).join('');
+
+const sect=[['g','บวก','อิเล็กทรอนิกส์ (DELTA, HANA) — ตามหุ้นชิปสหรัฐฯ'],['g','บวก','พลังงานต้นน้ำ (PTTEP) — น้ำมันขึ้น'],['r','ลบ','ท่องเที่ยว-สายการบิน (AOT, AAV, MINT) — น้ำมันแพง และข้อเสนอค่าเข้าประเทศ 450 บาท'],['r','ลบ','โรงไฟฟ้า (BGRIM, RATCH) — ต้นทุนก๊าซและ Bond Yield สูง'],['y','กลาง','ธนาคาร (KBANK, BBL, SCB) — ถูกต่างชาติขาย แม้ดอกเบี้ยโลกสูง']];
+document.getElementById('sect').innerHTML=sect.map(s=>`<li><span class="tag ${s[0]}">${esc(s[1])}</span><span>${esc(s[2])}</span></li>`).join('');
+
+const funds=[['ตลาดเงิน / ตราสารหนี้ระยะสั้น','g','บวก','ดอกเบี้ยยังสูง ได้ผลตอบแทนดีโดยเสี่ยงต่ำ','K-CASH-A (54,409 ล้าน)'],['หุ้นสหรัฐฯ S&P 500','y','กลาง','ฟื้นแรง แต่ Yield ใกล้ 5% กด valuation','SCBS&P500 (11,767 ล้าน), K-US500X-A(A) (11,081 ล้าน)'],['เซมิคอนดักเตอร์ / Nasdaq 100','y','กลาง','ข่าวดีระยะสั้น ผันผวนสูง','SCBSEMI(A), K-USXNDQ-A(A)'],['ทองคำ','y','กลาง','ทองฟื้น แต่ดอกเบี้ยจริงสูงเป็นแรงต้าน','K-GOLD-A(A) (9,772 ล้าน), SCBGOLD (8,304 ล้าน)'],['หุ้นไทย SET50','r','ระวัง','ต่างชาติขายต่อ ธนาคารและโรงไฟฟ้าถูกกด','K-SET50, SCBSET50'],['ตราสารหนี้ระยะยาว / REIT','r','ระวัง','Yield โลกขาขึ้น ราคาผันผวน','ABFTH']];
+document.getElementById('funds').innerHTML=funds.map(f=>`<tr><td><b>${esc(f[0])}</b></td><td><span class="tag ${f[1]}">${esc(f[2])}</span></td><td>${esc(f[3])}</td><td>${esc(f[4])}</td></tr>`).join('');
+
+const steps=[[1,'วันนี้ (18 ธ.ค.)','BOJ ประกาศดอกเบี้ย · คาด 1.50%'],[0,'คืนนี้','หุ้นสหรัฐฯ ออปชันหมดอายุรายไตรมาส'],[1,'พ. 23 ธ.ค. ~14:00','กนง. ประชุมครั้งสุดท้ายของปี (ปัจจุบัน 1.00%)'],[1,'พ. 23 ธ.ค. 20:30','PCE สหรัฐฯ · คาด 3.7% (ก่อนหน้า 3.8%)'],[0,'พฤ. 31 ธ.ค. 02:00','บันทึกการประชุม FOMC'],[1,'พ. 13 ม.ค. 20:30','CPI สหรัฐฯ เดือน ธ.ค.']];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step ${s[0]?'hi':''}"><div class="d">${esc(s[1])}</div><div>${esc(s[2])}</div></div>`).join('');
+}
+</script>
+
+</body>
+</html>

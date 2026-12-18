@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>รายงานฉบับเต็ม 18 ธ.ค. 2026</title>
+<meta name="description" content="รายงานตลาดเช้าฉบับเต็มสำหรับนักลงทุนทั่วไป">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#5a6168,#9aa7aa);--rule:light-dark(#dfe3e6,#24343a);--teal:light-dark(#0b5d63,#4fb7bd);--soft:light-dark(#eef5f5,#13232a);--up:light-dark(#0b7a4b,#4cc98d);--dn:light-dark(#b42318,#f07a6e);--warn:light-dark(#9a5b00,#f0b45a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;overflow-x:clip;margin:0;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--soft)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3,.stance .big{font-family:Anuphan,"IBM Plex Sans Thai",system-ui,sans-serif}
+h1,h2{font-weight:700;line-height:1.3;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,4.6vw,48px)}
+h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:6px}
+h3{font-size:19px;font-weight:600;line-height:1.4;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 20px}
+p{margin:0 0 10px}
+a{color:var(--teal)}
+.meta{color:var(--mute);font-size:15px;margin-bottom:14px}
+.hero{border-bottom:1px solid var(--rule)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.lead{font-size:19px;line-height:1.75;margin-top:16px;max-width:58ch}
+.stance{background:var(--teal);color:#fff;border-radius:14px;padding:22px}
+.stance b{display:block;font-size:14px;opacity:.85;font-weight:600}
+.stance .big{font-size:36px;font-weight:700;line-height:1.2;margin:6px 0 10px}
+.stance ul{margin:10px 0 0;padding-left:18px;font-size:15px;line-height:1.65}
+.stance small{display:block;margin-top:10px;font-size:13px;opacity:.85}
+.dial{display:flex;gap:4px;margin:14px 0 8px}
+.dial span{flex:1;height:8px;border-radius:4px;background:rgba(255,255,255,.28)}
+.dial span.on{background:#fff}
+.dlab{display:flex;justify-content:space-between;font-size:12px;opacity:.85}
+.nav{display:flex;gap:8px;overflow-x:auto;padding-block:12px;border-bottom:1px solid var(--rule);position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.nav a{flex:none;text-decoration:none;font-size:15px;padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--ink)}
+html{scroll-padding-top:72px}
+.easy{margin-top:18px;padding:14px 18px;border-left:4px solid var(--teal);background:var(--bg);border-radius:0 10px 10px 0}
+.alt .easy{background:var(--bg)}
+.band:not(.alt) .easy{background:var(--soft)}
+.easy b{color:var(--teal)}
+.note{font-size:14px;line-height:1.7;color:var(--mute);margin-top:12px}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.num{font-weight:600;white-space:nowrap}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+.chain span{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:6px 12px;font-size:15px}
+.chain i{font-style:normal;color:var(--teal);font-weight:700}
+.stories{display:grid;gap:18px}
+.story{border:1px solid var(--rule);border-radius:14px;padding:20px;background:var(--bg)}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.score{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute)}
+.score i{display:inline-block;width:18px;height:6px;border-radius:3px;background:var(--rule)}
+.score i.on{background:var(--teal)}
+.why{font-size:15px;color:var(--mute);margin-bottom:10px}
+.kv{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 14px;margin:0;font-size:16px}
+.kv dt{color:var(--mute);font-size:15px}
+.kv dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.tag{flex:none;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;display:inline-block;line-height:1.6}
+.tag.g{background:color-mix(in srgb,var(--up) 15%,transparent);color:var(--up)}
+.tag.r{background:color-mix(in srgb,var(--dn) 15%,transparent);color:var(--dn)}
+.tag.y{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.tag.b{background:color-mix(in srgb,var(--teal) 14%,transparent);color:var(--teal)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.flow{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 6.5em;align-items:center;gap:10px;font-size:15px}
+.track{position:relative;height:14px;background:var(--soft);border-radius:7px}
+.band.alt .track{background:var(--bg)}
+.track .bar{position:absolute;top:0;height:14px;border-radius:7px}
+.track .mid{position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--mute)}
+.row .amt{text-align:right;font-weight:600}
+.list{list-style:none;padding:0;margin:0}
+.list li{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.card{border:1px solid var(--rule);border-radius:12px;padding:16px;background:var(--bg)}
+.card .k{font-weight:600;color:var(--teal);margin-bottom:4px}
+.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.foot{font-size:14px;color:var(--mute)}
+.foot li{margin-bottom:4px}
+@media(max-width:760px){.hero .grid,.two{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:7em minmax(0,1fr) 5.5em;font-size:14px}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:6px}}
+@media(max-width:600px){body{font-size:16px}table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero"><div class="wrap grid">
+  <div>
+    <div class="meta">รายงานฉบับเต็ม · ศุกร์ 18 ธันวาคม 2026 · จัดทำ 07:44 น. · ข้อมูลปิดตลาดสหรัฐฯ และ SET วันที่ 17 ธ.ค.</div>
+    <h1>หุ้นชิปฟื้นแรง แต่ต้นทุนเงินทั่วโลกยังแพงขึ้น</h1>
+    <p class="lead">ข่าวคลายความเสี่ยงทางกฎหมายของ Nvidia ดันหุ้นเทคสหรัฐฯ ขึ้นแรงที่สุดในรอบเดือน ขณะที่ธนาคารกลางยุโรปขึ้นดอกเบี้ยตาม Fed น้ำมันขึ้นจากเหตุโจมตีเรือ และเงินต่างชาติยังไหลออกจากไทยทั้งหุ้นและพันธบัตร</p>
+    <p class="meta" style="margin-top:14px">ต้องการแค่ภาพรวม? <a href="../">ดูสรุป 1 หน้า</a></p>
+  </div>
+  <aside class="stance">
+    <b>มุมมองตลาดวันนี้</b>
+    <div class="big">ระมัดระวัง</div>
+    <div class="dial"><span></span><span></span><span class="on"></span><span></span></div>
+    <div class="dlab"><span>Risk-off</span><span>Cautious</span><span>Risk-on</span></div>
+    <ul>
+      <li>หุ้นฟื้นจากข่าวของบริษัทเดียว ไม่ใช่จากพื้นฐานที่ดีขึ้นทั้งตลาด</li>
+      <li>Bond Yield สหรัฐฯ ใกล้ 5% และตลาดคาด Fed ขึ้นดอกเบี้ยต่อ</li>
+      <li>วันนี้มี BOJ และออปชันหมดอายุ ราคาอาจแกว่งแรง</li>
+    </ul>
+    <small>Cautious = ยังรับความเสี่ยงได้บ้าง แต่ควรเลือกลงทุน · เป็นการประเมินเชิงวิจัย ไม่ใช่คำแนะนำซื้อขาย</small>
+  </aside>
+</div></header>
+
+<nav class="nav" aria-label="สารบัญ"><div class="wrap" style="display:flex;gap:8px">
+  <a href="#markets">ตัวเลขตลาด</a><a href="#news">ข่าวสำคัญ</a><a href="#flows">เงินไหล</a><a href="#thai">หุ้นไทย</a><a href="#ideas">ไอเดียกองทุน-หุ้น</a><a href="#calendar">ปฏิทิน</a><a href="#clients">คุยกับลูกค้า</a><a href="#sources">แหล่งข้อมูล</a>
+</div></nav>
+
+<section class="band" id="markets"><div class="wrap">
+  <h2>ตัวเลขตลาด</h2>
+  <p class="sub">Bond Yield = ผลตอบแทนพันธบัตร ยิ่งสูง ต้นทุนกู้ยืมยิ่งแพง · 1 bps = 0.01%</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>สินทรัพย์</th><th>ล่าสุด</th><th>1 วัน</th><th>ประเภทราคา</th><th>แปลว่าอะไร</th></tr></thead><tbody id="mk"></tbody></table></div>
+  <h3 style="margin-top:26px">เมื่อวานสินทรัพย์เชื่อมกันอย่างไร</h3>
+  <div class="chain"><span>ข่าว Nvidia คลายกังวล</span><i>→</i><span>ซื้อหุ้นชิป/AI</span><i>→</i><span>Nasdaq +4.1%, VIX −14%</span></div>
+  <div class="chain"><span>ว่างงานต่ำสุดตั้งแต่ยุค 1960 + น้ำมันขึ้น</span><i>→</i><span>คาด Fed ขึ้นดอกเบี้ยต่อ</span><i>→</i><span>Yield 2 ปี +8.5 bps</span></div>
+  <div class="chain"><span>ต่างชาติขายพันธบัตรไทย 8,900 ล้าน</span><i>→</i><span>บาทอ่อนเป็น 34.06</span><i>→</i><span>ทองไทยขึ้นมากกว่าทองโลก</span></div>
+  <p class="note">ราคาทองโลก น้ำมัน และ DXY เป็นราคาล่าสุดหลังตลาดปิด ไม่ใช่ settlement · ดัชนีเอเชียเป็นราคาระหว่างวัน 17 ธ.ค. · Bitcoin แหล่งข้อมูลให้ตัวเลขต่างกัน (44,516 และ 45,730 ดอลลาร์)</p>
+  <div class="easy"><b>สรุปง่าย ๆ:</b> หุ้นขึ้นเพราะข่าวดีเฉพาะกลุ่มเทค แต่ดอกเบี้ยและน้ำมันที่สูงยังเป็นแรงต้านของทั้งตลาด</div>
+</div></section>
+
+<section class="band alt" id="news"><div class="wrap">
+  <h2>ข่าวสำคัญ 6 เรื่อง</h2>
+  <p class="sub">เรียงตามผลกระทบ · คะแนน 5 = เปลี่ยนทิศตลาดหรือนโยบายดอกเบี้ย, 3 = กระทบบางกลุ่ม</p>
+  <div class="stories" id="stories"></div>
+  <div class="card" style="margin-top:18px">
+    <div class="k">AI &amp; Data Center: ภาพรวมวันนี้</div>
+    <p style="margin:0">ยังไม่มีหลักฐานว่าบริษัทใหญ่ลด CapEx (งบลงทุน) · Nvidia = ความกังวลของนักลงทุน พื้นฐานยังไม่แย่ลง · Micron และการเงินของ Data Center = เปลี่ยนสัดส่วนการใช้จ่าย ใช้หนี้มากขึ้น ต้นทุนเงินสูงขึ้น · ไม่มีข่าวใหม่ด้านแนวทาง CapEx ของ MSFT, AMZN, GOOGL, META, ORCL</p>
+  </div>
+  <div class="easy"><b>สรุปง่าย ๆ:</b> ข่าวหุ้นชิปดีขึ้นเฉพาะหน้า แต่ดอกเบี้ยและน้ำมันที่สูงยังเป็นแรงกดดันใหญ่ของปีหน้า</div>
+</div></section>
+
+<section class="band" id="flows"><div class="wrap">
+  <h2>เงินไหลจริง vs สัญญาณ</h2>
+  <p class="sub">เงินไหลจริง = ตัวเลขซื้อขายที่นับได้ · สัญญาณ = เบาะแสจากราคา ไม่ได้พิสูจน์ว่าเงินย้ายจริง</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>สินทรัพย์</th><th>ทิศทาง</th><th>จำนวน</th><th>ช่วงเวลา</th><th>แหล่ง</th></tr></thead><tbody id="fl"></tbody></table></div>
+  <div class="two" style="margin-top:24px">
+    <div><h3>สัญญาณการหมุนเวียน</h3><ul class="list" id="sig"></ul></div>
+    <div><h3>สมมติฐาน (ยังไม่ยืนยัน)</h3><ul class="list" id="hyp"></ul></div>
+  </div>
+  <div class="easy"><b>สรุปง่าย ๆ:</b> ภาพรวมเป็น Selective Rotation คือเลือกซื้อเฉพาะกลุ่ม ไม่ใช่ Risk-on ทั้งตลาด และเงินต่างชาติยังออกจากไทย</div>
+</div></section>
+
+<section class="band alt" id="thai"><div class="wrap">
+  <h2>ตลาดหุ้นไทย</h2>
+  <p class="sub">SET ปิด 1,439.80 จุด (−1.69, −0.12%) · มูลค่า 47,034 ล้านบาท · กรอบวัน 1,437.60–1,450.22 · 17 ธ.ค.</p>
+  <div class="two">
+    <div>
+      <h3>ใครซื้อ ใครขาย (ล้านบาท)</h3>
+      <div class="flow" id="inv"></div>
+      <p class="note">บาทปิด 34.06 (คาดวันนี้ 33.90–34.15) · ดอกเบี้ยนโยบาย 1.00% · กนง. ประชุม 23 ธ.ค. · Yield พันธบัตรไทย 10 ปี ยังยืนยันไม่ได้</p>
+    </div>
+    <div>
+      <h3>กลุ่มหุ้นและช่องทางผลกระทบ</h3>
+      <ul class="list" id="sect"></ul>
+    </div>
+  </div>
+  <p class="note">แนวต้าน 1,450 · แนวรับ 1,430 จุด (Maybank Securities, 17 ธ.ค.) · การปรับ SET50: CBG +2.72% หลังเข้า, TLI −6.51% หลังถูกคัดออก</p>
+  <div class="easy"><b>สรุปง่าย ๆ:</b> หุ้นไทยวันนี้น่าจะแยกกันเดิน อิเล็กทรอนิกส์และน้ำมันได้ประโยชน์ ท่องเที่ยว โรงไฟฟ้า สายการบินยังถูกกดดัน</div>
+</div></section>
+
+<section class="band" id="ideas"><div class="wrap">
+  <h2>ไอเดียกองทุนและหุ้น</h2>
+  <p class="sub">ข่าววันนี้เอื้อกองทุนตลาดเงินและตราสารหนี้ระยะสั้นมากที่สุด · ควรระวังตราสารหนี้ระยะยาว หุ้นไทย และ REIT</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>ประเภท</th><th>มุมมอง</th><th>กองทุน (AUM ล้านบาท)</th><th>เหตุผลจากข่าว</th><th>มุมมองจะเปลี่ยนเมื่อ</th></tr></thead><tbody id="fd"></tbody></table></div>
+  <p class="note">AUM จาก Finnomena ที่เปิดอ่านในรอบนี้ (หน้าเว็บไม่ระบุวันที่ของตัวเลข) · ค่าธรรมเนียมรวมที่เก็บจริงยังยืนยันไม่ได้ทุกกองทุน: Finnomena แสดง N/A ส่วน K-US500X-A(A) หน้า KBank แสดง "รวมอัตราส่วนค่าใช้จ่าย" 1.8723% โดยไม่ระบุว่าเก็บจริงหรือเป็นเพดาน · กองทุนที่ไม่มี AUM ยังไม่ได้เปิดยืนยันในรอบนี้</p>
+  <div class="two" style="margin-top:26px">
+    <div><h3>หุ้นที่อาจได้ประโยชน์</h3><div class="scroll"><table class="stack"><thead><tr><th>หุ้น</th><th>เหตุผล</th><th>ช่องทาง</th><th>มั่นใจ</th></tr></thead><tbody id="sb"></tbody></table></div></div>
+    <div><h3>หุ้นที่อาจถูกกระทบ</h3><div class="scroll"><table class="stack"><thead><tr><th>หุ้น</th><th>เหตุผล</th><th>ช่องทาง</th><th>มั่นใจ</th></tr></thead><tbody id="sh"></tbody></table></div></div>
+  </div>
+  <p class="note">ไอเดียสำหรับวิเคราะห์ต่อ ไม่ใช่คำแนะนำเฉพาะบุคคล · ยังไม่ครอบคลุมกองทุนผสมและบทวิเคราะห์โบรกเกอร์รายตัว</p>
+  <div class="easy"><b>สรุปง่าย ๆ:</b> เงินพักในกองทุนตลาดเงินดูปลอดภัยที่สุดวันนี้ หุ้นชิปและน้ำมันได้ข่าวดี แต่ต้องรับความผันผวน</div>
+</div></section>
+
+<section class="band alt" id="calendar"><div class="wrap">
+  <h2>ปฏิทินเศรษฐกิจ</h2>
+  <p class="sub">เวลาประเทศไทย · สหรัฐฯ ใช้เวลามาตรฐาน (ช้ากว่าไทย 12 ชั่วโมง)</p>
+  <h3>ตัวเลขที่ประกาศแล้ว</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>วันที่</th><th>ตัวเลข</th><th>ก่อนหน้า</th><th>คาด</th><th>จริง</th><th>ผล</th></tr></thead><tbody id="past"></tbody></table></div>
+  <h3 style="margin-top:26px">ข้างหน้า</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>วันที่</th><th>เหตุการณ์</th><th>คาด</th><th>ถ้าออกดี / ถ้าออกแย่</th></tr></thead><tbody id="next"></tbody></table></div>
+  <div class="easy"><b>สรุปง่าย ๆ:</b> วันนี้ลุ้น BOJ ส่วนวันพุธที่ 23 ธ.ค. มีทั้ง กนง. และเงินเฟ้อ PCE สหรัฐฯ ในวันเดียวกัน</div>
+</div></section>
+
+<section class="band" id="clients"><div class="wrap">
+  <h2>ประเด็นคุยกับลูกค้า</h2>
+  <div class="cards" id="tp" style="margin-top:14px"></div>
+  <h3 style="margin-top:28px">บทสรุปของนักวิเคราะห์</h3>
+  <div class="cards" id="bl"></div>
+  <h3 style="margin-top:28px">ศัพท์น่ารู้</h3>
+  <div class="gloss" id="gl"></div>
+</div></section>
+
+<footer class="band alt foot" id="sources"><div class="wrap">
+  <h2 style="color:var(--ink)">แหล่งข้อมูลและข้อจำกัด</h2>
+  <ul id="src" style="padding-left:18px;margin-top:12px"></ul>
+  <p style="margin-top:14px"><b>ยืนยันไม่ได้วันนี้:</b> Yield พันธบัตรไทย 10 ปี (ลอง ThaiBMA, InfoQuest) · ราคาปิดดัชนีเอเชีย · ค่าธรรมเนียมเก็บจริงของกองทุน · ETF flow รายวันสหรัฐฯ และ LSEG Lipper สัปดาห์ล่าสุด · ผล BOJ (ยังไม่ประกาศ) · CNBC และ AP ดึงข้อมูลไม่ได้ ดัชนีสหรัฐฯ จึงตรวจทานระหว่าง The Company Chronicle กับ NBC/Yahoo</p>
+  <p>รายงานนี้จัดทำเพื่อเป็นข้อมูลประกอบการตัดสินใจ ไม่ใช่คำแนะนำให้ซื้อหรือขายหลักทรัพย์ใด ๆ การลงทุนมีความเสี่ยง ผู้ลงทุนควรศึกษาข้อมูลก่อนตัดสินใจลงทุน</p>
+  <p><a href="../">← กลับหน้าสรุป 1 หน้า</a> · <a href="../../">ฉบับย้อนหลัง</a></p>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const set=(id,h)=>{const e=document.getElementById(id);if(e)e.innerHTML=h};
+const tag=(c,t)=>`<span class="tag ${c}">${esc(t)}</span>`;
+const sign=v=>v.startsWith('+')?'up':v.startsWith('−')?'dn':'';
+
+const mk=[
+['S&P 500','7,196.60','+3.19%','ปิด 17 ธ.ค.','แรงผิดปกติ ดีสุดอันดับ 2 ของปี ยังต่ำกว่าจุดสูงสุด 8%'],
+['Nasdaq Composite','24,420.18','+4.14%','ปิด 17 ธ.ค.','หุ้นเทคนำตลาด'],
+['Dow Jones','48,973.79','+2.21%','ปิด 17 ธ.ค.','ขึ้น 1,057 จุด'],
+['Russell 2000','2,667.86','+2.34%','ปิด 17 ธ.ค.','หุ้นเล็กขึ้นน้อยกว่าหุ้นเทคใหญ่'],
+['VIX (ดัชนีความกลัว)','20.38','−14.26%','ปิด 17 ธ.ค.','กลัวน้อยลง แต่ยังสูงกว่าปกติ (~15)'],
+['US Treasury 2 ปี','4.80%','+8.5 bps','ปิด 17 ธ.ค.','คาด Fed ขึ้นดอกเบี้ยต่อ'],
+['US Treasury 10 ปี','4.98%','+8 bps','ปิด 17 ธ.ค.','ใกล้ 5% กดดันหุ้นและพันธบัตรยาว'],
+['DXY (ดอลลาร์)','106.06','−0.53%','ล่าสุด 17 ธ.ค.','อ่อนเล็กน้อย แต่ยังแข็ง'],
+['USD/THB','34.06','บาทอ่อน','ปิดในประเทศ 17 ธ.ค.','อ่อนสุดรอบ 3 สัปดาห์'],
+['ทองคำโลก','$3,719.50','+2.22%','ฟิวเจอร์ส ล่าสุด','ฟื้นจากต่ำสุดรอบ 2 สัปดาห์'],
+['ทองแท่งไทย (ขาย/ซื้อ)','59,400 / 59,200','+300 บาท','สมาคมฯ ครั้งที่ 16, 17 ธ.ค.','เช้านี้อาจขยับตามทองโลก'],
+['น้ำมันเบรนท์','$87.51','+1.54%','ล่าสุด 17 ธ.ค.','เหตุโจมตีเรือใกล้บับเอลมันเดบ'],
+['น้ำมัน WTI','$80.64','+2.94%','ล่าสุด 17 ธ.ค.','ขึ้นแรงกว่าปกติ'],
+['Bitcoin','~$44,500–45,700','+1% ถึง +4%','เช้า 18 ธ.ค.','ยังต่ำกว่า 50,000'],
+['SET Index','1,439.80','−0.12%','ปิด 17 ธ.ค.','ลงเล็กน้อย ต่างชาติขายหนัก'],
+['Nikkei 225','59,622.85','+2.7%','ระหว่างวัน 17 ธ.ค.','ขึ้นตามหุ้นชิป'],
+['Hang Seng','21,916.82','−0.2%','ระหว่างวัน 17 ธ.ค.','ทรงตัว'],
+['Shanghai','3,617.75','−0.1%','ระหว่างวัน 17 ธ.ค.','ทรงตัว'],
+['Taiex','ยังยืนยันไม่ได้','+3.8%','ระหว่างวัน 17 ธ.ค.','ได้ประโยชน์จากหุ้นชิป']];
+set('mk',mk.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td class="num">${esc(r[1])}</td><td class="num ${sign(r[2])}">${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join(''));
+
+const st=[
+{s:5,t:'ธนาคารกลางยังขึ้นดอกเบี้ย Bond Yield ใกล้ 5%',why:'กำหนดต้นทุนเงินและ valuation ของสินทรัพย์ทุกประเภท',
+ what:'Fed ขึ้น 0.25% เป็น 4.00–4.25% (9 ธ.ค., เสียง 12-0) · ECB ขึ้นเงินฝากเป็น 2.75% (17 ธ.ค.) · BoE คงที่ 4% เสียง 5-4 · CPI สหรัฐฯ พ.ย. 3.7%, Core 2.9% · ตลาดให้โอกาส Fed ขึ้นอีกเดือน ม.ค. ราว 82% (เป็นความคาดหวังของตลาด)',
+ cause:'น้ำมันแพงจากความขัดแย้งตะวันออกกลางดันเงินเฟ้อ ขณะที่ตลาดแรงงานยังแน่น (ผู้ขอสวัสดิการว่างงาน 181,000 ราย)',
+ win:'ธนาคาร, กองทุนตลาดเงิน, ตราสารหนี้ระยะสั้น',lose:'หุ้น valuation สูง, REIT, สาธารณูปโภค, ตราสารหนี้ยาว',
+ th:'ส่วนต่างดอกเบี้ยไทย (1.00%) กับสหรัฐฯ กว้าง กดบาทและดึงเงินออกจากพันธบัตรไทย',tf:'กลาง (1–6 เดือน)',watch:'PCE 23 ธ.ค., บันทึก FOMC 31 ธ.ค., CPI 13 ม.ค.',type:'พื้นฐาน'},
+{s:4,t:'Lutnick ยืนข้าง Nvidia หุ้นชิปพุ่ง',why:'ขยับหุ้นเทคทั่วโลกแรงผิดปกติในวันเดียว',
+ what:'รัฐมนตรีพาณิชย์บอกกรรมาธิการวุฒิสภาว่า "ไม่น่าเป็นไปได้" ที่ชิป Nvidia ไหลไปจีนโดยตรง และไม่เชื่อว่า CEO รู้เรื่องลักลอบส่งชิปของ Megaspeed · Nvidia ขาย H200 ให้จีนราว 127,000 ชิ้นโดยได้อนุญาต · NVDA +11.75%, AMD +11.6%, AVGO +7.87%, SOX +8.65%',
+ cause:'หุ้นถูกกดจากความเสี่ยงทางกฎหมาย (ร่วงกว่า 40% จากจุดสูงสุด 6 ต.ค.) ไม่ใช่ยอดขายแย่ลง เมื่อความเสี่ยงดูเบาลงราคาจึงดีดกลับ',
+ win:'NVDA, AMD, AVGO, TSM, ห่วงโซ่ AI',lose:'—',th:'DELTA +4.73%, HANA +3.05% เมื่อวาน',tf:'สั้น (วัน–สัปดาห์)',watch:'คำฟ้องผู้บริหาร Megaspeed, กฎส่งออกชิปใหม่, สถานะ CEO',type:'อารมณ์ตลาด'},
+{s:4,t:'วันนี้ลุ้น BOJ เงินเยนใกล้ 162',why:'อาจเปลี่ยนทิศค่าเงินและกระแสเงินทั่วเอเชีย',
+ what:'คาด BOJ ขึ้นจาก 1.25% เป็น 1.50% ครั้งที่ 3 ของปี · รมว.คลังญี่ปุ่นพร้อมพยุงเยน หลัง ก.ค. ญี่ปุ่น-สหรัฐฯ ร่วมซื้อเยนกว่า 96,000 ล้านดอลลาร์ · ผลยังไม่ประกาศ',
+ cause:'เยนอ่อนทำให้ของนำเข้าแพง ญี่ปุ่นขาดดุลการค้าราว 1.2 ล้านล้านเยนใน พ.ย.',
+ win:'ธนาคารญี่ปุ่น, กองทุนหุ้นญี่ปุ่นแบบไม่ป้องกันค่าเงิน (ถ้าเยนแข็ง)',lose:'ผู้ส่งออกญี่ปุ่น, สินทรัพย์ที่ซื้อด้วยเงินกู้เยน',
+ th:'ผลทางอ้อมต่อนักท่องเที่ยวญี่ปุ่นและการลงทุนในนิคมฯ (WHA, AMATA)',tf:'สั้น–กลาง',watch:'ถ้อยแถลง Ueda, การแทรกแซงค่าเงิน',type:'พื้นฐาน'},
+{s:4,t:'น้ำมันขึ้นจากเหตุโจมตีเรือ',why:'เป็นต้นเหตุหลักของเงินเฟ้อที่ทำให้ธนาคารกลางขึ้นดอกเบี้ย',
+ what:'เบรนท์ราว 87.5 ดอลลาร์ (+1.5%) WTI ราว 80.6 (+2.9%) หลังเรือบรรทุกน้ำมันเสียหายอีกลำใกล้ช่องแคบบับเอลมันเดบ',
+ cause:'ความเสี่ยงต่อเส้นทางขนส่งทำให้ค่าประกันและค่าขนส่งสูงขึ้น',
+ win:'PTTEP (สำรวจและผลิตปิโตรเลียม)',lose:'AAV, โรงไฟฟ้าก๊าซ (BGRIM, RATCH), ผู้บริโภค',
+ th:'ไทยนำเข้าพลังงานสุทธิ น้ำมันแพงกดดุลบัญชีเดินสะพัดและเงินบาท',tf:'สั้น–กลาง',watch:'เหตุโจมตีเรือเพิ่ม, สต็อก EIA',type:'พื้นฐาน'},
+{s:3,t:'Micron กำไรสูงเป็นประวัติการณ์ แต่หุ้นร่วงหลังตลาดปิด',why:'สำคัญต่อกลุ่มหน่วยความจำและ AI ไม่ได้ขยับทั้งตลาด',
+ what:'ไตรมาส ก.ย.–3 ธ.ค. รายได้ 63,610 ล้านดอลลาร์ (คาด 62,160) EPS 39.93 (คาด 38.44) คาดไตรมาสหน้า 68,000 ± 1,500 ล้าน · หุ้นลงราว 4% หลังตลาดปิด',
+ cause:'CEO เตือนว่าใบอนุญาตส่งออก กฎ Data Center การหาเงินทุน และตลาดผู้บริโภคที่อ่อน กระทบมุมมองความต้องการ · หุ้นขึ้นไปแล้ว 7% ก่อนประกาศ',
+ win:'—',lose:'MU, SK Hynix, Samsung อาจถูกขายทำกำไรวันนี้',th:'HANA, KCE อ่อนไหวต่อรอบอิเล็กทรอนิกส์',tf:'สั้น',watch:'ราคา MU และหุ้นชิปเกาหลีวันนี้',type:'อารมณ์ตลาด'},
+{s:3,t:'ดีลการเงิน AI ก้อนใหญ่',why:'ยืนยันว่าการลงทุน AI ยังเดินหน้า แต่พึ่งเงินกู้มากขึ้น',
+ what:'(ตามรายงานข่าว) Anthropic เจรจากู้ราว 17,000 ล้านดอลลาร์ซื้อชิป Nvidia · Samsung วางแผนลงทุนผลิตชิปในสหรัฐฯ สูงสุด 133,000 ล้าน · Apple-Micron ดีลหน่วยความจำ 8,500 ล้าน · เงินกู้ 3,100 ล้านที่ Nvidia หนุนยังขายไม่หมด · TeraWulf ออกหุ้นกู้ดอกเบี้ย 10.9%',
+ cause:'Data Center ต้องใช้เงินมหาศาล บริษัทจึงหันมาใช้หนี้',win:'ผู้ผลิตชิปและอุปกรณ์ Data Center',lose:'ผู้กู้ที่ต้นทุนเงินสูงขึ้น',
+ th:'DELTA ได้ประโยชน์ถ้า Data Center ยังสร้างต่อ',tf:'กลาง–ยาว',watch:'การชะลอหรือยกเลิกโครงการ Data Center',type:'พื้นฐาน'}];
+set('stories',st.map(x=>`<article class="story"><div class="shead"><h3>${esc(x.t)}</h3><div class="score">ผลกระทบ ${[1,2,3,4,5].map(i=>`<i class="${i<=x.s?'on':''}"></i>`).join('')} ${x.s}/5</div></div><div class="why">${esc(x.why)}</div><dl class="kv">
+<dt>เกิดอะไรขึ้น</dt><dd>${esc(x.what)}</dd><dt>ทำไม</dt><dd>${esc(x.cause)}</dd>
+<dt>ได้ประโยชน์</dt><dd>${esc(x.win)}</dd><dt>เสียประโยชน์</dt><dd>${esc(x.lose)}</dd>
+<dt>เชื่อมกับไทย</dt><dd>${esc(x.th)}</dd><dt>ติดตาม</dt><dd>${esc(x.watch)}</dd>
+<dt>กรอบเวลา / ประเภท</dt><dd><span class="chips">${tag('b',x.tf)}${tag(x.type==='พื้นฐาน'?'y':'g',x.type)}</span></dd></dl></article>`).join(''));
+
+const fl=[['หุ้นไทย — ต่างชาติ','r','ออก','−3,746.78 ล้านบาท','17 ธ.ค.','InfoQuest'],['หุ้นไทย — รายย่อย','g','เข้า','+4,030.60 ล้านบาท','17 ธ.ค.','InfoQuest'],['พันธบัตรไทย — ต่างชาติ','r','ออก','ราว −8,900 ล้านบาท (มีพันธบัตรครบกำหนด 10,876 ล้านวันเดียวกัน)','17 ธ.ค.','InfoQuest, ข้าวหุ้น'],['Bitcoin ETF สหรัฐฯ','r','ออก 5 วันติด','−1,063.6 ล้านดอลลาร์ (−281.6 ล้านใน 16 ธ.ค.)','10–16 ธ.ค.','Farside'],['กองทุนตลาดเงินสหรัฐฯ','g','เข้า','+15.18 พันล้านดอลลาร์ (รวม 8.09 ล้านล้าน)','สัปดาห์ถึง 9 ธ.ค.','ICI'],['กองทุนหุ้นทั่วโลก','g','เข้า','+17.14 พันล้านดอลลาร์ (ยุโรป +11.65)','สัปดาห์ถึง 2 ธ.ค. (ล่าสุดที่หาได้)','LSEG Lipper ผ่าน Reuters'],['กองทุนตราสารหนี้ทั่วโลก','r','ออก 4 สัปดาห์ติด','−4.49 พันล้านดอลลาร์','สัปดาห์ถึง 2 ธ.ค.','LSEG Lipper ผ่าน Reuters'],['กองทุนหุ้น EM','g','เข้า 9 สัปดาห์ติด','+2.1 พันล้านดอลลาร์','สัปดาห์ถึง 2 ธ.ค.','LSEG Lipper ผ่าน Reuters']];
+set('fl',fl.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${tag(r[1],r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td></tr>`).join(''));
+set('sig',['หุ้นใหญ่ชนะหุ้นเฉลี่ย: SPY +3.30% vs RSP +1.73%','เติบโตชนะหุ้นเล็ก: Nasdaq +4.14% vs Russell +2.34%','ตลาดพันธบัตรไม่เชื่อว่าดอกเบี้ยจะลด: Yield ขึ้นทั้ง 2 และ 10 ปี','ใน SET: อิเล็กทรอนิกส์และปิโตรเคมีขึ้น ธนาคาร โรงไฟฟ้า ท่องเที่ยว สื่อสาร ถูกขาย'].map(t=>`<li>${esc(t)}</li>`).join(''));
+set('hyp',['นักลงทุนที่เคยลดน้ำหนักหุ้นชิปอาจซื้อคืนก่อนออปชันหมดอายุ ถ้าใช่ แรงซื้ออาจไม่ต่อเนื่อง','ต่างชาติที่ขายไทยอาจย้ายไปไต้หวัน เกาหลี หรือพันธบัตรสหรัฐฯ ที่ให้ผลตอบแทนสูงกว่า แต่ยังไม่มีข้อมูลพิสูจน์ปลายทาง'].map(t=>`<li>${esc(t)}</li>`).join(''));
+
+const inv=[['ต่างชาติ',-3746.78],['สถาบันในประเทศ',-188.94],['บัญชีโบรกเกอร์',-94.87],['รายย่อยในประเทศ',4030.60]];
+set('inv',inv.map(([n,v])=>{const w=Math.abs(v)/4100*50;return `<div class="row"><span>${esc(n)}</span><div class="track"><div class="mid"></div><div class="bar" style="left:${v<0?50-w:50}%;width:${w}%;background:var(${v<0?'--dn':'--up'})"></div></div><span class="amt ${v<0?'dn':'up'}">${v>0?'+':'−'}${Math.abs(v).toLocaleString('en-US',{maximumFractionDigits:0})}</span></div>`}).join(''));
+set('sect',[['g','บวก','อิเล็กทรอนิกส์ (DELTA, HANA) — หุ้นชิปสหรัฐฯ +8.65%, DELTA Taiwan +6.59% · อารมณ์ตลาด + valuation'],['g','บวก','พลังงานต้นน้ำ (PTTEP) — น้ำมันขึ้น · กำไรโดยตรง'],['r','ลบ','โรงไฟฟ้า (BGRIM −5.6%, RATCH −4.5%) — ต้นทุนก๊าซ + Yield เกิน 4.9% · กำไร + valuation'],['r','ลบ','ท่องเที่ยว-สายการบิน (AOT, MINT, AWC, AAV −6.45%) — ข้อเสนอค่าเข้าประเทศ 450 บาท นักท่องเที่ยวอ่อน น้ำมันแพง · กำไร + อารมณ์ตลาด'],['y','กลาง','ธนาคาร (KBANK, BBL, SCB) — ต่างชาติขายหนัก · อารมณ์ตลาด']].map(s=>`<li>${tag(s[0],s[1])}<span>${esc(s[2])}</span></li>`).join(''));
+
+const fd=[['ตลาดเงิน','g','บวก','K-CASH-A (54,409)','ดอกเบี้ยยังสูง เงินพักได้ผลตอบแทนสม่ำเสมอ','กนง. ลดดอกเบี้ย'],['ตราสารหนี้ระยะสั้น','g','บวก','K-SFPLUS-A, SCBSFFPLUS','ได้ดอกเบี้ยสูง ความเสี่ยงราคาต่ำ','กนง. ลดดอกเบี้ย'],['ตราสารหนี้ระยะกลาง','y','กลาง','KFAFIX-A, K-FIXEDPLUS-A','ต่างชาติขายพันธบัตรไทยกดราคาบางส่วน','เงินต่างชาติกลับเข้า'],['ตราสารหนี้ระยะยาว','r','ระวัง','ABFTH','Yield โลกขาขึ้น ราคาผันผวน','Fed ส่งสัญญาณหยุดขึ้น'],['ตราสารหนี้ต่างประเทศ','y','กลาง','UGIS-N','ผลตอบแทนสูงขึ้น แต่ราคาถูกกดเมื่อ Yield ขึ้น','PCE ต่ำกว่าคาด'],['หุ้นไทย','r','ระวัง','K-SET50, SCBSET50','ต่างชาติขายต่อ ธนาคารและโรงไฟฟ้าถูกกด','ต่างชาติกลับมาซื้อสุทธิ'],['หุ้นสหรัฐฯ S&P 500','y','กลาง','SCBS&P500 (11,767), K-US500X-A(A) (11,081)','ฟื้นแรง แต่ Yield ใกล้ 5% กด valuation','PCE 23 ธ.ค. ต่ำกว่าคาด'],['Nasdaq 100 / เซมิคอนดักเตอร์','y','กลาง','K-USXNDQ-A(A), SCBSEMI(A)','Nvidia ฟื้น แต่ Micron ร่วงหลังปิด ผันผวนสูง','กฎส่งออกชิปชัดเจนขึ้น'],['หุ้นเกาหลี / ญี่ปุ่น','y','กลาง','SCBKEQTG','ได้อานิสงส์ชิป แต่ BOJ อาจทำให้เยนแกว่ง','ผล BOJ วันนี้'],['ทองคำ','y','กลาง','K-GOLD-A(A) (9,772, ป้องกันค่าเงิน), SCBGOLD (8,304, ไม่ป้องกัน)','ทองฟื้น +2.2% แต่ดอกเบี้ยจริงสูงเป็นแรงต้าน','Fed หยุดขึ้น หรือความขัดแย้งลุกลาม'],['REIT / โครงสร้างพื้นฐาน','r','ระวัง','—','Bond Yield สูงลดเสน่ห์เงินปันผล','Yield ลดลง']];
+set('fd',fd.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${tag(r[1],r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td></tr>`).join(''));
+const stk=(rows)=>rows.map(r=>`<tr><td><b>${esc(r[0])}</b><br><span style="color:var(--mute);font-size:14px">${esc(r[1])}</span></td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('');
+set('sb',stk([['DELTA','อุปกรณ์จ่ายไฟ Data Center','หุ้นชิปสหรัฐฯ พุ่ง, ดีล AI ใหม่','อารมณ์ตลาด + valuation','กลาง'],['HANA','ประกอบชิป/แผงวงจร','รอบหุ้นชิปฟื้น','อารมณ์ตลาด','กลาง'],['PTTEP','สำรวจและผลิตปิโตรเลียม','น้ำมันขึ้น 1.5–2.9%','กำไรโดยตรง','กลาง'],['KBANK, BBL','ธนาคาร','ดอกเบี้ยโลกสูง แต่ถูกต่างชาติขาย','กำไรบางส่วน','ต่ำ']]));
+set('sh',stk([['AAV','สายการบินต้นทุนต่ำ','น้ำมันแพง + ข้อเสนอค่าเข้าประเทศ','กำไรโดยตรง','สูง'],['AOT','ท่าอากาศยาน','นักท่องเที่ยวรายสัปดาห์อ่อน','กำไร + อารมณ์ตลาด','กลาง'],['BGRIM, RATCH','ผลิตไฟฟ้า','ต้นทุนก๊าซ + Yield สูง','กำไร + valuation','กลาง'],['MINT, CENTEL','โรงแรม/ร้านอาหาร','ความกังวลท่องเที่ยว','กำไร + อารมณ์ตลาด','ต่ำ']]));
+
+set('past',[['17 ธ.ค.','ผู้ขอสวัสดิการว่างงานสหรัฐฯ','ยืนยันไม่ได้','ยืนยันไม่ได้','181,000','ต่ำสุดตั้งแต่ยุค 1960','g'],['17 ธ.ค.','ราคานำเข้าสหรัฐฯ พ.ย.','ยืนยันไม่ได้','ยืนยันไม่ได้','เพิ่มขึ้น','แย่กว่าคาด (เงินเฟ้อ)','r'],['17 ธ.ค.','BoE ดอกเบี้ย','4.00%','บางส่วนคาดขึ้น','4.00% (5-4)','ผ่อนคลายกว่าคาด','g'],['17 ธ.ค.','ECB ดอกเบี้ยเงินฝาก','2.50%*','2.75%','2.75%','ตามคาด','y'],['16 ธ.ค.','ยอดค้าปลีกสหรัฐฯ พ.ย.','+0.3%','0.0%','0.0%','ตามคาด','y'],['10 ธ.ค.','CPI สหรัฐฯ พ.ย. (ต่อปี)','ยืนยันไม่ได้','ยืนยันไม่ได้','3.7% (Core 2.9%)','สูงกว่าเป้า 2% มาก','r']].map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b></td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td class="num">${esc(r[4])}</td><td>${tag(r[6],r[5])}</td></tr>`).join(''));
+set('next',[['ศ. 18 ธ.ค. (กลางวัน)','BOJ ประกาศดอกเบี้ย','1.50%','ขึ้นตามคาด ส่งสัญญาณค่อยเป็นค่อยไป → ตลาดนิ่ง / ส่งสัญญาณขึ้นเร็ว → เยนแข็ง หุ้นเอเชียผันผวน'],['ศ. 18 ธ.ค. คืน','ออปชันสหรัฐฯ หมดอายุรายไตรมาส','—','ราคาอาจแกว่งแรงระหว่างวัน'],['อ. 22 ธ.ค. 22:00','ความเชื่อมั่นผู้บริโภคสหรัฐฯ','ยืนยันไม่ได้','—'],['พ. 23 ธ.ค. ~14:00','กนง. (ปัจจุบัน 1.00%)','ยืนยันไม่ได้','ลด → กองทุนตลาดเงินได้ผลตอบแทนน้อยลง บาทอาจอ่อน / คง → บาทมีแรงหนุน'],['พ. 23 ธ.ค. 20:30','PCE สหรัฐฯ พ.ย.','3.7% (ก่อน 3.8%)','ต่ำกว่าคาด → Yield ลด หุ้นได้แรงหนุน / สูงกว่าคาด → โอกาส Fed ขึ้น ม.ค. สูงขึ้น'],['พ. 23 ธ.ค. 20:30','GDP สหรัฐฯ ไตรมาส 3 (ครั้งที่ 3)','ก่อนหน้า 4.3%','—'],['ศ. 25 ธ.ค.','คริสต์มาส ตลาดสหรัฐฯ ปิด','—','—'],['พฤ. 31 ธ.ค. 02:00','บันทึกการประชุม FOMC','—','ดูว่ากรรมการต้องการขึ้นดอกเบี้ยอีกกี่ครั้ง'],['พ. 13 ม.ค. 20:30','CPI สหรัฐฯ ธ.ค.','ยังไม่มี','—']].map(r=>`<tr><td class="num">${esc(r[0])}</td><td><b>${esc(r[1])}</b></td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join(''));
+
+set('tp',[['หุ้นเทคฟื้นแรง แต่ยังไม่ใช่สัญญาณว่าจบขาลง','Nvidia ขึ้น 12% เพราะความเสี่ยงทางกฎหมายลดลง ไม่ใช่กำไรเปลี่ยน ใครถือกองทุนหุ้นสหรัฐฯ หรือเทคอยู่ ไม่ต้องตื่นเต้นหรือรีบเพิ่ม ดูว่าสัดส่วนยังตรงแผนหรือไม่'],['ดอกเบี้ยโลกยังขึ้น เงินพักก็ได้ผลตอบแทน','Fed และ ECB เพิ่งขึ้นดอกเบี้ย เงินสดหรือกองทุนตลาดเงินช่วยลดความผันผวนของพอร์ต ส่วนตราสารหนี้ยาวอาจผันผวนตามดอกเบี้ย'],['ทองคำและเงินบาท','ทองฟื้นมาราว 3,720 ดอลลาร์ บาทอ่อนเป็น 34.06 ทำให้ทองไทยขึ้นมากกว่าทองโลก ทองยังเป็นตัวกระจายความเสี่ยงที่ดี แต่ดอกเบี้ยสูงจำกัดการขึ้นระยะสั้น']].map(c=>`<div class="card"><div class="k">${esc(c[0])}</div><p style="margin:0">${esc(c[1])}</p></div>`).join(''));
+set('bl',[['ความเสี่ยงสำคัญที่สุด','ข้อเท็จจริง: ธนาคารกลางขึ้นดอกเบี้ย เงินเฟ้อสหรัฐฯ 3.7% · ความเห็น: ถ้าน้ำมันยังขึ้น ดอกเบี้ยโลกอาจสูงนานกว่าที่ตลาดหุ้นสะท้อนไว้'],['โอกาสอยู่ที่ไหน','ข้อเท็จจริง: ความต้องการชิป AI ยังแข็ง (Micron คาดรายได้ 68,000 ล้าน) · ความเห็น: หุ้นห่วงโซ่ Data Center ที่ราคาลงมามากอาจมีโอกาส แต่ควรค่อยเป็นค่อยไป'],['อะไรจะเปลี่ยนมุมมอง','PCE ต่ำกว่าคาดและน้ำมันลด → อาจเป็น Neutral/Risk-on · Nvidia ถูกดำเนินคดี หรือเยนแข็งเร็ว → อาจเป็น Risk-off']].map(c=>`<div class="card"><div class="k">${esc(c[0])}</div><p style="margin:0">${esc(c[1])}</p></div>`).join(''));
+set('gl',[['Bond Yield','ผลตอบแทนพันธบัตร ยิ่งสูงยิ่งแปลว่าต้นทุนกู้ยืมแพง หุ้นมักถูกกดดัน'],['bps','หน่วยวัดดอกเบี้ย 1 bps = 0.01% ขึ้น 8 bps คือขึ้น 0.08%'],['Yen carry trade','กู้เงินเยนดอกเบี้ยต่ำไปลงทุนที่อื่น ถ้าเยนแข็งเร็วต้องรีบขายสินทรัพย์คืน'],['Options expiration','วันที่สัญญาออปชันจำนวนมากหมดอายุพร้อมกัน ราคาหุ้นมักแกว่งแรง'],['Export controls','มาตรการจำกัดการส่งออกสินค้าเทคโนโลยี เช่น ชิป AI ไปบางประเทศ']].map(c=>`<div class="card"><div class="k">${esc(c[0])}</div><p style="margin:0">${esc(c[1])}</p></div>`).join(''));
+
+const src=[['Federal Reserve — FOMC statement, 9 ธ.ค.','https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm'],['BLS — CPI พ.ย., 10 ธ.ค.','https://www.bls.gov/news.release/cpi.nr0.htm'],['Reuters ผ่าน Investing.com — Lutnick/Nvidia, 17 ธ.ค.','https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197'],['NBC ผ่าน Yahoo Finance — Tech stocks gain $1.5T, 17 ธ.ค.','https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html'],['The Company Chronicle — ราคาปิด 17 ธ.ค.','https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026'],['Zacks ผ่าน Yahoo Finance — 16 ธ.ค.','https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html'],['Micron — ผลประกอบการ, 17 ธ.ค.','https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html'],['StockAnalysis — Micron vs คาด, 17 ธ.ค.','https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/'],['Global Finance — ECB/BoE, 17 ธ.ค.','https://gfmag.com/economics-policy-regulation/ecb-hikes-rates-as-boe-remains-firm/'],['FXStreet — เยนก่อน BOJ, 17 ธ.ค.','https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249'],['Longbridge — Yield 2 ปี, 17 ธ.ค.','https://longbridge.com/en/news/309095356'],['Trading Economics — US 10Y, 17–18 ธ.ค.','https://tradingeconomics.com/united-states/government-bond-yield'],['ZeroHedge — ดีล AI, 17 ธ.ค.','https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold'],['AP ผ่าน Yahoo — ตลาดเอเชีย, 17 ธ.ค.','https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-led-tech-050624415.html'],['investingLive — เอเชียแปซิฟิก, 16 ธ.ค.','https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/'],['Farside — Bitcoin ETF flows ถึง 16 ธ.ค.','https://farside.co.uk/btc/'],['Eurasia Business News — Bitcoin, 18 ธ.ค.','https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/'],['Reuters ผ่าน Investing.com — LSEG Lipper ถึง 2 ธ.ค.','https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762'],['ICI — กองทุนตลาดเงิน, 10 ธ.ค.','https://www.ici.org/research/stats/mmf'],['InfoQuest — ซื้อขายรายกลุ่ม, 17 ธ.ค.','https://www.infoquest.co.th/2026/694926'],['HoonSmart — สรุปตลาด, 17 ธ.ค.','https://hoonsmart.com/archives/453712'],['The Bangkok Insight — หุ้นไทย, 17 ธ.ค.','https://www.thebangkokinsight.com/news/stock-finance/stock/1732389/'],['InfoQuest/ryt9 — เงินบาท, 17 ธ.ค.','https://www.ryt9.com/s/iq/12863646'],['ข้าวหุ้น — เงินบาท/พันธบัตรครบกำหนด, 17 ธ.ค.','https://www.kaohoon.com/news/889659'],['สมาคมค้าทองคำ — 17 ธ.ค. 16:26 น.','https://www.goldtraders.or.th/'],['ธปท. — ตาราง กนง.','https://www.bot.or.th/th/our-roles/monetary-policy/mpc-meeting.html'],['ฐานเศรษฐกิจ — มติ กนง. 28 ต.ค.','https://www.thansettakij.com/economy/672432'],['EconomyFacts — ปฏิทินสหรัฐฯ','https://economyfacts.us/calendar/2026-12'],['Macrobond — สัปดาห์ 21 ธ.ค.','https://www.macrobond.com/resources/macro-charts/week-of-december-21-2026'],['Finnomena — K-CASH-A','https://www.finnomena.com/fund/K-CASH-A'],['Finnomena — SCBS&P500','https://www.finnomena.com/fund/SCBS&P500'],['Finnomena — K-US500X-A(A)','https://www.finnomena.com/fund/K-US500X-A(A)'],['KBank — K-US500X-A(A)','https://www.kasikornbank.com/th/personal/invest/mutual-fund/pages/K-US500X-A(A).aspx'],['Finnomena — K-GOLD-A(A)','https://www.finnomena.com/fund/K-GOLD-A(A)'],['Finnomena — SCBGOLD','https://www.finnomena.com/fund/SCBGOLD']];
+set('src',src.map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join(''));
+}
+</script>
+<p class="note band" style="padding-block:0 24px">* ตัวเลขก่อนหน้าของ ECB คำนวณจาก 2.75% − 0.25% (ประมาณการจากการคำนวณ)</p>
+
+</body>
+</html>
