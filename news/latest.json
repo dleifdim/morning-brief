@@ -195,12 +195,12 @@
   [
    1,
    "วันนี้ ~14:00",
-   "กนง. ประกาศดอกเบี้ย คาดคง 1.00%"
+   "กนง. ประกาศดอกเบี้ย · คาดคง 1.00% (ก่อนหน้า 1.00%)"
   ],
   [
    1,
    "วันนี้ 20:30",
-   "เงินเฟ้อ PCE สหรัฐฯ พ.ย. + GDP ไตรมาส 3"
+   "เงินเฟ้อ PCE สหรัฐฯ พ.ย. · คาด 3.7% ต่อปี (ก่อนหน้า 3.8%) · Core คาด 3.3–3.4% (ก่อนหน้า 3.3%)"
   ],
   [
    0,
@@ -226,51 +226,51 @@
  "sources": [
   [
    "AP (Yahoo)",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+   "https://investinglive.com/news/us-october-pce-core-inflation-m-m-vs-0-3-expected/"
   ],
   [
    "Eurasia Business News",
-   "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
   ],
   [
    "Motley Fool",
-   "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+   "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
   ],
   [
    "Babypips",
-   "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+   "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
   ],
   [
    "Advisor Perspectives",
-   "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+   "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
   ],
   [
    "Global Oil Shock (CNBC)",
-   "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+   "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
   ],
   [
    "HoonSmart",
-   "https://hoonsmart.com/archives/454453"
+   "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
   ],
   [
    "InfoQuest (หุ้น)",
-   "https://www.infoquest.co.th/2026/697077"
+   "https://tradingeconomics.com/articles/12182026183700.htm"
   ],
   [
    "InfoQuest (ตราสารหนี้)",
-   "https://www.infoquest.co.th/2026/697091"
+   "https://hoonsmart.com/archives/454453"
   ],
   [
    "InfoQuest (เงินบาท)",
-   "https://www.infoquest.co.th/2026/696570"
+   "https://www.infoquest.co.th/2026/697077"
   ],
   [
    "กรุงเทพธุรกิจ",
-   "https://bangkokbiznews.com/finance/stock/1265835"
+   "https://www.infoquest.co.th/2026/696570"
   ],
   [
    "สมาคมค้าทองคำ",
-   "https://www.goldtraders.or.th/"
+   "https://www.pptvhd36.com/wealth/monetary/289140"
   ]
  ],
  "full": "https://dleifdim.github.io/morning-brief/full/",
