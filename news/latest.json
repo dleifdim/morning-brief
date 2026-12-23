@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "made": "07:56",
+ "made": "11:11",
  "asof": "ราคาปิด อ. 22 ธ.ค. 2569",
  "headline": "หุ้นชิปสหรัฐฯ ร่วง 4.6% หลังกฎหมายคุมส่งออกผ่าน น้ำมันพุ่ง 3.6% ก่อนวันชี้ชะตา กนง. และ PCE",
  "lead": "หุ้นสหรัฐฯ หยุดขึ้น 4 วันติด เพราะหุ้นชิปถูกขายหนัก ความเชื่อมั่นผู้บริโภคสหรัฐฯ ร่วงแรงสุดในรอบหลายปี และน้ำมันเบรนท์ขึ้นไปเกือบ 94 ดอลลาร์ ส่วนหุ้นไทยทรงตัว วันนี้บ่าย กนง. ประกาศดอกเบี้ย และค่ำนี้มีเงินเฟ้อ PCE สหรัฐฯ",
@@ -42,8 +42,8 @@
   ],
   [
    "USD/THB",
-   "34.16",
-   "เปิด 22 ธ.ค.",
+   "34.05",
+   "แข็งค่าจาก 34.10",
    0
   ],
   [
@@ -54,9 +54,9 @@
   ],
   [
    "ทองแท่งไทย (ขาย)",
-   "58,050",
-   "−1,050 บาท",
-   -1
+   "58,100",
+   "+50 บาท เช้านี้",
+   1
   ],
   [
    "น้ำมันเบรนท์",
@@ -77,11 +77,11 @@
    1
   ]
  ],
- "fignote": "ราคาปิด 22 ธ.ค. · ทองโลก ดอลลาร์ และ Bitcoin เป็นราคาล่าสุด 16:00 น. นิวยอร์ก (Babypips) · ทองโลกอีกแหล่ง (Kitco 18:03 น.) $3,601 +0.07% · Bitcoin อีกแหล่งรายงานลงราว 2% ช่วงเช้า · USD/THB ปิด 22 ธ.ค. ยังยืนยันไม่ได้ จึงใช้ราคาเปิด · Yield 10 ปี อีกแหล่งรายงานราว 5.01% · 1 bps = 0.01%",
+ "fignote": "ราคาปิด 22 ธ.ค. · ทองโลก ดอลลาร์ และ Bitcoin เป็นราคาล่าสุด 16:00 น. นิวยอร์ก (Babypips) · ทองโลกอีกแหล่ง (Kitco 18:03 น.) $3,601 +0.07% · Bitcoin อีกแหล่งรายงานลงราว 2% ช่วงเช้า · USD/THB เปิดเช้า 23 ธ.ค. (ปิด 22 ธ.ค. 34.10 ตาม ttb) · ทองไทยเปิดเช้า 23 ธ.ค. หลังลง 1,050 บาทเมื่อวาน · Yield 10 ปี อีกแหล่งรายงานราว 5.01% · 1 bps = 0.01%",
  "quick": [
   [
    "หุ้นชิปร่วงแรง",
-   "SOX −4.6% Nvidia ราว −4% หลังกฎหมายคุมชิปผ่าน และ S&P Global ลดอันดับเครดิต Nvidia Nasdaq −1.08%"
+   "SOX −4.6% หลังกฎหมายคุมชิปผ่าน แต่เช้านี้ทรัมป์ยังไม่รับปากลงนาม หุ้นเอเชียจึงฟื้น (Kospi +1% กว่า)"
   ],
   [
    "คนอเมริกันมั่นใจน้อยลงมาก",
@@ -104,7 +104,7 @@
   [
    4,
    "หุ้นชิปร่วงหลังกฎหมายคุมส่งออกชิปผ่านสภาครบ",
-   "สภาผู้แทนฯ ผ่านกฎหมายคุมส่งออกชิปขั้นสูงและเครื่องผลิตชิปไปจีนด้วยเสียง 331-0 (รวม MATCH Act) ตอนนี้อยู่บนโต๊ะทรัมป์ ยังไม่ชัดว่าจะลงนามหรือไม่ · SOX −4.6% · Nvidia ลง 3.95% (AP) ถึง 4.6% (Eurasia Business News) · Marvell −9.3% ช่วงกลางวัน",
+   "สภาผู้แทนฯ ผ่านกฎหมายคุมส่งออกชิปขั้นสูงและเครื่องผลิตชิปไปจีนด้วยเสียง 331-0 (รวม MATCH Act) ทรัมป์ตอบว่า “We'll see” และบอก WSJ ว่ากฎหมายอาจทำให้หุ้นชิปลง “อย่างมาก” ซึ่งไม่ดีกับสหรัฐฯ (ABC News) จึงยังไม่ชัดว่าจะลงนามหรือไม่ · SOX −4.6%",
    "กองเซมิคอนดักเตอร์ กอง Nasdaq 100 และกองหุ้นเกาหลีถูกกดดัน กองหุ้นไทยที่ถือหุ้นอิเล็กทรอนิกส์อาจผันผวน"
   ],
   [
@@ -230,47 +230,47 @@
   ],
   [
    "Eurasia Business News",
-   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+   "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
   ],
   [
    "Motley Fool",
-   "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+   "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs"
   ],
   [
    "Babypips",
-   "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+   "https://www.mitihoon.com/2026/12/23/706780/"
   ],
   [
    "Advisor Perspectives",
-   "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+   "https://www.pptvhd36.com/wealth/stock-investment/289217"
   ],
   [
    "Global Oil Shock (CNBC)",
-   "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
   ],
   [
    "HoonSmart",
-   "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+   "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
   ],
   [
    "InfoQuest (หุ้น)",
-   "https://tradingeconomics.com/articles/12182026183700.htm"
+   "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
   ],
   [
    "InfoQuest (ตราสารหนี้)",
-   "https://hoonsmart.com/archives/454453"
+   "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
   ],
   [
    "InfoQuest (เงินบาท)",
-   "https://www.infoquest.co.th/2026/697077"
+   "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
   ],
   [
    "กรุงเทพธุรกิจ",
-   "https://www.infoquest.co.th/2026/696570"
+   "https://tradingeconomics.com/articles/12182026183700.htm"
   ],
   [
    "สมาคมค้าทองคำ",
-   "https://www.pptvhd36.com/wealth/monetary/289140"
+   "https://hoonsmart.com/archives/454453"
   ]
  ],
  "full": "https://dleifdim.github.io/morning-brief/full/",
